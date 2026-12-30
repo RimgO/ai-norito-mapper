@@ -8,6 +8,7 @@
 
 - CiNii『祝詞全集』書誌 https://ci.nii.ac.jp/ncid/BN10732918.amp
 - 神社本庁「大祓」 https://www.jinjahoncho.or.jp/omatsuri/ooharae/
+- 縁ノ研「大祓詞の全文ひらがな」 https://ennoken.com/oharae-norito-zenbun-hiragana/
 - 延喜式 巻第八 本文 https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi08.htm
 
 ほかの参考先はページの末尾にあります。目的や神様の分類、神話の順番のつなぎ方は、このページ独自の整理です。海岸線のデータは Natural Earth です。

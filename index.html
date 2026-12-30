@@ -104,7 +104,36 @@ h1{font-size:clamp(36px,6vw,56px);font-weight:800;line-height:1.1}
 <g fill="none" stroke="#e9f7fa" stroke-width="5" stroke-linecap="round" opacity=".85"><path d="M700 235q90-40 190 10t150 80"/><path d="M730 262q80-20 150 20t130 60" opacity=".6"/></g>
 </svg>
 <div class="steps" id="steps"></div></div>
-<div class="top" id="sagasu"><h2>祝詞は、ほかにもあります</h2>
+</section>
+
+<style>
+.half{display:grid;grid-template-columns:3fr 4fr;gap:16px 28px}.half h3{margin-bottom:10px}
+.half ol{list-style:none;margin:0;padding:0;border-left:3px solid var(--red)}
+.half li{padding:0 0 14px 18px;position:relative;font-size:15.5px}.half li:last-child{padding-bottom:0}
+.half li::before{content:"";position:absolute;left:-8px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+.half b{display:block;font:600 17.5px/1.5 var(--m)}
+@media(max-width:700px){.half{grid-template-columns:minmax(0,1fr)}}
+.ver{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.ver dl{margin:8px 0 0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 8px;font-size:15px}.ver dt{color:var(--sub)}.ver dd{margin:0}
+</style>
+<section class="band" id="yomu"><div class="in"><h2>大祓詞の前半は国の物語、後半は祓の物語です</h2>
+<p>四柱の神様が出てくるのは、詞の最後のほうです。その前に、国の始まりと、罪が生まれるまでが語られます。</p>
+<div class="half"><div><h3>前半</h3><ol>
+<li><b>神々の相談</b>高天原の神々が集まり、天孫に国を任せると決める。</li>
+<li><b>国の始まり</b>天孫が降り、都に立派な宮を建てる。</li>
+<li><b>罪の発生</b>国に暮らす人々が、天つ罪、国つ罪を犯す。</li>
+<li><b>祓の作法</b>木や菅(すげ)を切り整えて供え、祝詞を述べる。</li></ol></div>
+<div><h3>後半</h3><ol>
+<li><b>神々が聞き届ける</b>天つ神は天の戸を開き、国つ神は山に登って聞く。</li>
+<li><b>罪が消えるたとえ</b>風が雲を吹き払うように。朝夕の風が霧を払うように。港の大船が綱を解いて海へ出るように。鋭い鎌が茂みを払うように。</li>
+<li><b>四柱の神様の受け渡し</b>川から海へ、海の底から根の国へ運ばれ、罪はなくなる。</li></ol></div></div>
+<h3>同じ大祓の詞にも、三つの版があります</h3>
+<div class="pair ver"><div><h3>延喜式の版</h3><dl><dt>時期</dt><dd>927年にまとまる</dd><dt>向ける相手</dt><dd>集まった役人に読み聞かせる</dd><dt>罪の名</dt><dd>一つずつ並べる</dd></dl></div>
+<div><h3>内務省の版</h3><dl><dt>時期</dt><dd>1914年</dd><dt>向ける相手</dt><dd>集まった人に読み聞かせる</dd><dt>罪の名</dt><dd>並べない</dd></dl></div>
+<div><h3>神社本庁の版</h3><dl><dt>時期</dt><dd>1948年に例文として示す</dd><dt>向ける相手</dt><dd>神々に申し上げる</dd><dt>罪の名</dt><dd>並べない</dd></dl></div></div>
+<p>平安時代には、神々に申し上げる形へ変えた「中臣祓」も生まれ、個人の祈りに使われました。このページの早見では、延喜式の版を扱います。</p>
+<p>今の大祓詞の全文を声に出して読みたい方には、縁ノ研の<a href="https://ennoken.com/oharae-norito-zenbun-hiragana/">ひらがな全文と覚え方の記事</a>があります。</p></div></section>
+
+<section class="hero"><div class="top" id="sagasu"><h2>祝詞は、ほかにもあります</h2>
 <p>大祓の詞は、平安時代の法典『延喜式』に「六月晦大祓」として載っています。同じ巻には全部で27編の祝詞があり、稲の実り、風、火、旅の無事をそれぞれの神様に祈ります。ここからは、別に伝わる中臣寿詞(なかとみのよごと)を加えた28編を、神様、人物、時期、場所から引けます。名前を押すと、関係する祝詞が画面の下に出ます。</p>
 <input id="q" type="search" placeholder="名前で探す 例 瀬織津比売、出雲、6月" aria-label="神様、人物、場所、祝詞を探す" autocomplete="off"><div id="res" class="chips" aria-live="polite"></div><div class="chips" id="first"></div></div>
 </section>
@@ -181,7 +210,7 @@ figure{margin:0;display:grid;gap:8px}figcaption{font:600 18px var(--m)}
 <p class="n">CiNii の書誌には巻の題だけが載り、収録された祝詞の一覧はありません。そのため、このページの神様や場所は『祝詞全集』の本文からではなく、公開されている延喜式の本文から拾いました。</p>
 <h3>読むときの注意</h3>
 <p class="n">たとえば「古開」は「古関」とも書かれるなど、写本や活字本で字が違うことがあります。ここでは一つにそろえました。祝詞からの引用は、古典の本文を読みやすい書き下しにしたものです。龍田の祝詞の「志貴嶋の天皇」は名が書かれておらず、崇神天皇とするのは龍田大社の社伝などによる読み方です。祝詞の題の読みは、青木紀元の説によるものにそろえました。</p>
-<p class="n">参考 <a href="https://www.jinjahoncho.or.jp/omatsuri/ooharae/">神社本庁「大祓」</a>、<a href="https://ci.nii.ac.jp/ncid/BN10732918.amp">CiNii『祝詞全集』書誌</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi08.htm">延喜式 巻第八 本文</a>、<a href="http://www.hafuri.com/norito/17_tatarigami.html">遷却祟神 訓読</a>、<a href="https://dokatakayo.hatenablog.com/entry/2021/03/20/081009">中臣寿詞 本文</a>、<a href="https://ja.wikipedia.org/wiki/祝詞">Wikipedia 祝詞</a>、<a href="https://ja.wikipedia.org/wiki/大祓詞">大祓詞</a>、<a href="https://ja.wikipedia.org/wiki/出雲国造神賀詞">出雲国造神賀詞</a>、<a href="https://ja.wikipedia.org/wiki/中臣寿詞">中臣寿詞</a>、<a href="https://k-rain.repo.nii.ac.jp/record/754/files/kokugakuinzasshi_123_09_003.pdf">入倉滉太「賀茂真淵と本居宣長における祝詞認識の相違」</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi01.htm">延喜式 巻第一</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi04.htm">巻第四</a>、<a href="https://d-museum.kokugakuin.ac.jp/esj/">國學院大學 延喜式祭祀関連条文対応データベース</a>、<a href="https://www.weblio.jp/content/%E5%BB%B6%E5%96%9C%E5%BC%8F%E7%A5%9D%E8%A9%9E">延喜式祝詞の一覧(読みと文体)</a>、<a href="https://www.pref.shimane.lg.jp/bunkazai/plusonline/index.data/lecture3-1.pdf">島根県「日本書紀と出雲」</a>、<a href="https://ja.kyoto.travel/event/season/june/">京都観光Navi 夏越の祓</a></p>
+<p class="n">参考 <a href="https://www.jinjahoncho.or.jp/omatsuri/ooharae/">神社本庁「大祓」</a>、<a href="https://ennoken.com/oharae-norito-zenbun-hiragana/">縁ノ研「大祓詞の全文ひらがな」</a>、<a href="https://ja.wikisource.org/wiki/%E5%A4%A7%E7%A5%93%E8%A9%9E">Wikisource「大祓詞」</a>、<a href="https://ci.nii.ac.jp/ncid/BN10732918.amp">CiNii『祝詞全集』書誌</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi08.htm">延喜式 巻第八 本文</a>、<a href="http://www.hafuri.com/norito/17_tatarigami.html">遷却祟神 訓読</a>、<a href="https://dokatakayo.hatenablog.com/entry/2021/03/20/081009">中臣寿詞 本文</a>、<a href="https://ja.wikipedia.org/wiki/祝詞">Wikipedia 祝詞</a>、<a href="https://ja.wikipedia.org/wiki/大祓詞">大祓詞</a>、<a href="https://ja.wikipedia.org/wiki/出雲国造神賀詞">出雲国造神賀詞</a>、<a href="https://ja.wikipedia.org/wiki/中臣寿詞">中臣寿詞</a>、<a href="https://k-rain.repo.nii.ac.jp/record/754/files/kokugakuinzasshi_123_09_003.pdf">入倉滉太「賀茂真淵と本居宣長における祝詞認識の相違」</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi01.htm">延喜式 巻第一</a>、<a href="https://miko.org/~uraki/kuon/furu/text/rituryou/engi/engi04.htm">巻第四</a>、<a href="https://d-museum.kokugakuin.ac.jp/esj/">國學院大學 延喜式祭祀関連条文対応データベース</a>、<a href="https://www.weblio.jp/content/%E5%BB%B6%E5%96%9C%E5%BC%8F%E7%A5%9D%E8%A9%9E">延喜式祝詞の一覧(読みと文体)</a>、<a href="https://www.pref.shimane.lg.jp/bunkazai/plusonline/index.data/lecture3-1.pdf">島根県「日本書紀と出雲」</a>、<a href="https://ja.kyoto.travel/event/season/june/">京都観光Navi 夏越の祓</a></p>
 <p class="n">このページは個人が制作したもので、神社本庁、神社新報社、各神社とは関係ありません。分類や図は制作者による独自の整理です。</p>
 <p class="n">Created by RinK</p></div></section>
 
